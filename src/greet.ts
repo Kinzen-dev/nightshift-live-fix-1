@@ -1,3 +1,3 @@
 export function greet(user) {
-  return 'Hi ' + user.name;
+  return 'Hi ' + (user?.name ?? 'there');
 }
